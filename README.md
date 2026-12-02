@@ -1,4 +1,4 @@
-(https://github.com/user-attachments/files/35725685/README.21.md)
+
 <div align="center">
 
 # 🛒 Superstore Sales
